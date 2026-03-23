@@ -1,0 +1,93 @@
+/* Add these new styles to the existing StatCard.css */
+
+.stat-card-value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-block;
+}
+
+.stat-card-value:hover {
+  color: var(--accent-primary);
+}
+
+.stat-edit-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  margin-left: 8px;
+  border-radius: 4px;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  opacity: 0;
+}
+
+.stat-card:hover .stat-edit-btn {
+  opacity: 1;
+}
+
+.stat-edit-btn:hover {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--accent-primary);
+}
+
+.edit-mode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.stat-input {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--accent-primary);
+  color: var(--text-primary);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  outline: none;
+  width: 120px;
+}
+
+.stat-input:focus {
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.stat-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.stat-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 4px;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-btn-save {
+  color: var(--success);
+}
+
+.stat-btn-save:hover {
+  background-color: rgba(16, 185, 129, 0.1);
+}
+
+.stat-btn-cancel {
+  color: var(--error);
+}
+
+.stat-btn-cancel:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+}
